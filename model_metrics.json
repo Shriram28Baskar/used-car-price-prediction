@@ -1,0 +1,52 @@
+{
+    "model_comparison": {
+        "Linear Regression (Ridge)": {
+            "RMSE": 359533.9832442585,
+            "MAE": 156832.23940125626,
+            "R2": 0.8336767840284335,
+            "Time_s": 0.88
+        },
+        "Random Forest Regressor": {
+            "RMSE": 314869.1791586739,
+            "MAE": 111074.26176535971,
+            "R2": 0.8724344854480568,
+            "Time_s": 11.13
+        },
+        "LightGBM Regressor": {
+            "RMSE": 318787.19186024903,
+            "MAE": 117515.39814636341,
+            "R2": 0.8692400609590616,
+            "Time_s": 6.65
+        },
+        "XGBoost Regressor": {
+            "RMSE": 315666.57820362435,
+            "MAE": 116132.37154611413,
+            "R2": 0.8717875537774261,
+            "Time_s": 4.86
+        },
+        "Tuned XGBoost (Final Candidate)": {
+            "RMSE": 311524.64939774637,
+            "MAE": 107931.49513462123,
+            "R2": 0.8751300858738112
+        }
+    },
+    "feature_importances": {
+        "Maker": 0.33788952231407166,
+        "model": 0.25887033343315125,
+        "manufacture_year": 0.12145241349935532,
+        "engine_power": 0.09146775305271149,
+        "Age of car": 0.07058089226484299,
+        "transmission": 0.04005550593137741,
+        "engine_displacement": 0.024016883224248886,
+        "fuel_type": 0.018663523718714714,
+        "Location": 0.011958112940192223,
+        "Distance": 0.008723796345293522,
+        "seat_count": 0.005723095033317804,
+        "Owner Type": 0.004547411575913429,
+        "door_count": 0.004050267394632101,
+        "body_type": 0.0011008459841832519,
+        "Vroom Audit Rating": 0.0008995427051559091
+    },
+    "best_model": "Tuned XGBoost (Final Candidate)",
+    "best_params": "{'regressor__subsample': 0.8, 'regressor__n_estimators': 450, 'regressor__max_depth': 10, 'regressor__learning_rate': 0.03, 'regressor__colsample_bytree': 0.7}"
+}
